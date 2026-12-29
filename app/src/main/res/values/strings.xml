@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Kairo</string>
+    <string name="auth_headline">Think in full\ncolor with Kairo.</string>
+    <string name="auth_subtitle">Sharp reasoning, 10 natural male &amp; female voices, image creation, custom personalities, and online/offline freedom.</string>
+    <string name="sign_in_with_google">Continue with Google</string>
+    <string name="auth_security_note">Secured with Google Sign-In &amp; Firebase Auth. 10,000 credits reset weekly.</string>
+    <string name="tab_chat">Chat</string>
+    <string name="tab_studio">Studio</string>
+    <string name="tab_bots">Bots</string>
+    <string name="composer_hint">Ask Kairo anything…</string>
+    <string name="think_effortlessly">Think Deep</string>
+    <string name="web_search_label">Web Focus</string>
+    <string name="offline_banner">Offline Mode — saved chats, bots, notes &amp; voice read-aloud work locally.</string>
+    <string name="online_mode_label">Online</string>
+    <string name="offline_mode_label">Offline</string>
+    <string name="new_chat">New Chat</string>
+    <string name="history_title">Conversations</string>
+    <string name="model_switcher_title">Select Intelligence Mode</string>
+    <string name="model_switcher_note">All modes run live on Firebase AI Logic with automatic failover.</string>
+    <string name="studio_title">Creative Studio</string>
+    <string name="studio_subtitle">Generate 1K–4K images, video storyboards, song blueprints &amp; audio transcripts.</string>
+    <string name="bots_title">AI Personalities</string>
+    <string name="bots_subtitle">Talk to specialized bots or build your own custom Kairo partner.</string>
+    <string name="create_bot">Create Bot</string>
+    <string name="settings_title">Profile &amp; Credits</string>
+    <string name="sign_out">Sign out</string>
+    <string name="voice_assistant_title">Voice Mode</string>
+    <string name="voice_tap_to_speak">Tap the orb to speak</string>
+    <string name="voice_listening">Listening…</string>
+    <string name="voice_thinking">Thinking…</string>
+    <string name="voice_speaking">Speaking response…</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Kairo",
+  "description": "Original multi-model AI companion with 10 natural male and female voices, system voice assistant support, offline mode, image studio, custom bots, and weekly credits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
